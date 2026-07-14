@@ -1,0 +1,7 @@
+﻿task,config_id,max_features,ngram_range,C,validation_metric,validation_score,threshold
+aspect,1,6000,"(1, 1)",0.5,f1_micro,0.9458557865024377,0.4
+aspect,2,8000,"(1, 2)",1.0,f1_micro,0.9502170028082716,0.4
+aspect,3,12000,"(1, 2)",2.0,f1_micro,0.9541427826993225,0.45
+sentiment,1,6000,"(1, 1)",0.5,f1_macro,0.8075135149085166,
+sentiment,2,8000,"(1, 2)",1.0,f1_macro,0.8705646478101567,
+sentiment,3,12000,"(1, 2)",2.0,f1_macro,0.8839278183629945,

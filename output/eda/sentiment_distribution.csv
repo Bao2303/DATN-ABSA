@@ -1,0 +1,17 @@
+aspect,sentiment,count
+nhan_su_dich_vu,tieu_cuc,896
+nhan_su_dich_vu,trung_lap,1289
+nhan_su_dich_vu,tich_cuc,1392
+nhan_su_dich_vu,rat_tich_cuc,1484
+lich_trinh_di_chuyen_luu_tru,tieu_cuc,1700
+lich_trinh_di_chuyen_luu_tru,trung_lap,1745
+lich_trinh_di_chuyen_luu_tru,tich_cuc,990
+lich_trinh_di_chuyen_luu_tru,rat_tich_cuc,769
+an_uong_gia_ca,tieu_cuc,1110
+an_uong_gia_ca,trung_lap,1407
+an_uong_gia_ca,tich_cuc,813
+an_uong_gia_ca,rat_tich_cuc,602
+trai_nghiem_diem_den,tieu_cuc,1248
+trai_nghiem_diem_den,trung_lap,1417
+trai_nghiem_diem_den,tich_cuc,1041
+trai_nghiem_diem_den,rat_tich_cuc,1480

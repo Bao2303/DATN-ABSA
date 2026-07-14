@@ -1,0 +1,2 @@
+model_key,model_name,task,test_reviews,accuracy,precision,recall,f1_micro,f1_macro,hamming_loss,threshold,epochs_run
+lstm,BiLSTM,aspect_multilabel,710,0.7225352112676057,0.938659793814433,0.9449922158796056,0.9418153607447634,0.9409582176541376,0.07922535211267606,0.6,10

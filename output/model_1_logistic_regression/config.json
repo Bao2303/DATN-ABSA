@@ -1,0 +1,32 @@
+{
+  "status": "completed",
+  "model_key": "lr",
+  "model_name": "Logistic Regression",
+  "preprocessing": "clean_text_4class_sentiment_v3",
+  "text_column": "noi_dung_xu_ly",
+  "random_state": 42,
+  "train_reviews": 5680,
+  "validation_reviews": 710,
+  "test_reviews": 710,
+  "train_sentiment_examples": 15519,
+  "validation_sentiment_examples": 1937,
+  "test_sentiment_examples": 1927,
+  "aspect_threshold": 0.45,
+  "vectorizer": {
+    "max_features": 12000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "sublinear_tf": true
+  },
+  "classifier": {
+    "C": 2.0,
+    "max_iter": 300,
+    "solver": "saga",
+    "class_weight": "balanced",
+    "tol": 0.01,
+    "random_state": 42
+  }
+}

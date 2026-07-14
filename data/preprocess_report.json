@@ -1,0 +1,14 @@
+{
+  "source_file": "data/DataGoc.csv",
+  "output_file": "data/data_xu_ly_hoan_chinh.csv",
+  "input_rows": 7100,
+  "empty_reviews_removed": 0,
+  "duplicate_reviews_removed": 0,
+  "output_rows": 7100,
+  "text_representation": "clean_text_4class_sentiment_v3",
+  "word_segmentation": null,
+  "deduplication_columns": [
+    "ten_tour",
+    "noi_dung_binh_luan"
+  ]
+}

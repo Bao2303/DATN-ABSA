@@ -1,0 +1,2 @@
+model_key,model_name,task,test_reviews,accuracy,precision,recall,f1_micro,f1_macro,hamming_loss,threshold
+lr,Logistic Regression,aspect_multilabel,710,0.7549295774647887,0.9587083112758074,0.939802802283342,0.94916142557652,0.9489300402837517,0.06830985915492958,0.45

@@ -1,0 +1,2 @@
+model_key,model_name,task,test_examples,accuracy,precision,recall,f1_weighted,f1_macro,epochs_run
+lstm,BiLSTM,sentiment_by_aspect,1927,0.9034769071094966,0.903604637222518,0.9034769071094966,0.9024758864820754,0.9040950770283522,10

@@ -1,0 +1,38 @@
+{
+  "status": "completed",
+  "model_key": "lstm",
+  "model_name": "BiLSTM",
+  "preprocessing": "clean_text_4class_sentiment_v3",
+  "text_column": "noi_dung_xu_ly",
+  "random_state": 42,
+  "epochs": 10,
+  "train_reviews": 5680,
+  "validation_reviews": 710,
+  "test_reviews": 710,
+  "train_sentiment_examples": 15519,
+  "validation_sentiment_examples": 1937,
+  "test_sentiment_examples": 1927,
+  "aspect_threshold": 0.6,
+  "aspect_hyperparameters": {
+    "vocab_size": 15000,
+    "max_length": 100,
+    "embedding_dim": 128,
+    "lstm_units": 64,
+    "dropout": 0.3,
+    "batch_size": 64
+  },
+  "sentiment_hyperparameters": {
+    "vocab_size": 15000,
+    "max_length": 100,
+    "embedding_dim": 128,
+    "lstm_units": 64,
+    "dropout": 0.3,
+    "batch_size": 64
+  },
+  "vocab_size": 15000,
+  "max_length": 100,
+  "embedding_dim": 128,
+  "lstm_units": 64,
+  "dropout": 0.3,
+  "batch_size": 64
+}

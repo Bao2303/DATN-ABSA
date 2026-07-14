@@ -1,0 +1,7 @@
+﻿task,config_id,vocab_size,max_length,embedding_dim,lstm_units,dropout,batch_size,validation_metric,validation_score,threshold,tuning_epochs,tuning_fraction
+aspect,1,12000,80,96,48,0.25,64,f1_micro,0.8300138953219083,0.4,2,0.5
+aspect,2,15000,100,128,64,0.3,64,f1_micro,0.821127385707945,0.4,2,0.5
+aspect,3,18000,120,128,64,0.4,128,f1_micro,0.8145315487571702,0.45,2,0.5
+sentiment,1,12000,80,96,48,0.25,64,f1_macro,0.7477169804103725,,2,0.5
+sentiment,2,15000,100,128,64,0.3,64,f1_macro,0.7878149067120375,,2,0.5
+sentiment,3,18000,120,128,64,0.4,128,f1_macro,0.6644274441664109,,2,0.5

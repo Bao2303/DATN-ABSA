@@ -1,0 +1,13 @@
+# Python tự sinh
+__pycache__/
+*.py[cod]
+
+# Môi trường ảo nếu sau này tạo
+.venv/
+venv/
+env/
+
+# File hệ thống macOS
+.DS_Store
+._*
+__MACOSX/
